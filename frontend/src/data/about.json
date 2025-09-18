@@ -1,0 +1,16 @@
+{
+    "aboutUs": [
+        {
+            "name": "Dylan Rusch",
+            "description": "Hello, I'm Dylan Rusch, a softmore studying computer science at Iowa State University.  I started programming in 2019 and have gained knowledge on the concepts of Data Structures, Object Oriented Programming, Java, Python, GDScript, Legv8, HTML, CSS and Javascript through my studies at ISU.",
+            "picture": "/assets/dylanrusch.jpg",
+            "email": "dmrusch@iastate.edu"
+        },
+        {
+            "name": "Jackson Stoppel",
+            "description": "Jackson Stoppel is currently a junior attenting Iowa State University studying computer science. He is 20 years old and got into coding during the pandemic, teaching himself from videos on YouTube.",
+            "picture": "/assets/IMG_3332.jpeg",
+            "email": "jstoppel@iastate.edu"
+        }
+    ]
+}

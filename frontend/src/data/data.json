@@ -1,0 +1,196 @@
+{
+    "": [
+        {
+            "id": 0,
+            "name": "Model K",
+            "year": "1939",
+            "description": "Simple demonstration circuit shows proof for applying Boolean logic to the design of computers.",
+            "picture": "https://images.computerhistory.org/revonline/images/xd127.80p-03-01.jpg?w=600",
+            "type": "hardware"
+        },
+        {
+            "id": 1,
+            "name": "Z3 Computer",
+            "year": "1941",
+            "description": "An early computer that uses 2,300 relays, performs floating point binary artithmetic and has a 22-bit word length.  Used for aerodynamic calculations during WW2.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_computers_1941.zusez3.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 2,
+            "name": "ENIAC",
+            "year": "1946",
+            "description": "ENIAC '(Electronic Numerical Integrator and Computer)' was the first computer to be programmable, electronic and be used for general-purpose applications. It was funded by the US government during WWII and took up over 1,800 square feet of space. It could perform 5,000 additions, 357 multiplications, or 38 divisions in one second.",
+            "picture": "https://www.simslifecycle.com/wp-content/uploads/sites/2/2022/01/Electronic-Numerical-Integrator-And-Computer.png",
+            "type": "hardware"
+        },
+        {
+            "id": 3,
+            "name": "ERA 1101",
+            "year": "1950",
+            "description": "One of the first commercially produced computers, intended for high-speed computing.  It stored 1 million bits on its magnetic drum.",
+            "picture": "https://upload.wikimedia.org/wikipedia/commons/b/b8/UNIVAC-1101BRL61-0901.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 4,
+            "name": "Keyboard Input",
+            "year": "1956",
+            "description": "MIT reseachers discovered a way to input data onto computers without using punched cards or paper tape.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_sw.languages_1956.whirlwind.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 5,
+            "name": "The Microprocessor",
+            "year": "1971",
+            "description": "Intel announced the first microprocessor developed for Busicom. It has 2,250 transistors that can perform 90,000 operations per second in four-bit chunks.",
+            "picture": "https://upload.wikimedia.org/wikipedia/commons/5/55/Intel_C4004.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 6,
+            "name": "The HP-35",
+            "year": "1971",
+            "description": "Marketed as a 'fast extremely accurate electronic rule', this early era calculator could perform logorithamic and trigonometric functions. Additionally, it could save these solution for a later date due to its solid-state memory.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_computers_1971.hp35.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 7,
+            "name": "Apple-1",
+            "year": "1976",
+            "description": "Designed by Steve Wozniak, the Apple-1 is a single-board computer for hobbyists.  Only about 200 were sold--humble beginnings for the tech giant.",
+            "picture": "https://images.macrumors.com/t/CDnR1WHcykcxQh5zSzf6Rn-CjXQ=/1600x0/article-new/2022/06/apple-1.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 8,
+            "name": "Commodore 64",
+            "year": "1982",
+            "description": "The Commodore 64 comes with 64KB of RAM and impressive graphics.  It contains thousands of software applications for the user to enjoy. It has the record for most units sold of a single computer even today, selling 22 million units!",
+            "picture": "https://oldcomputers.net/pics/C64combo.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 9,
+            "name": "IMB Personal Machine",
+            "year": "1987",
+            "description": "IBM's new system contained a new operating system OS/2 and allowed the use of a mouse for user input.  Many credit this sytem for popularizing the floppy disk drive and video graphics array.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_computers_1981.ibmpc.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 10,
+            "name": "First Camera Phone",
+            "year": "2000",
+            "description": "Japanese company SoftBank releases the first phone with an integrated digital camera.  The camera had a maximum resolution of 0.11 megapixels, a 256-color display and could share photos wirelessly.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_computers_2000.Sharp_Jphone.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 11,
+            "name": "Macbook Air",
+            "year": "2008",
+            "description": "Apple introduces their new ultra-thin laptop that uses a SSD instead of the more common hard drive.  This laptop has a long battery life, integrated camera and Wi-Fi.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_computers_2008.macbookair.jpg",
+            "type": "hardware"
+        },
+        {
+            "id": 12,
+            "name": "Grace Hopper's A-O",
+            "year": "1952",
+            "description": "Mathmatician Grace Hopper created the A-O; one of the first compilers that allows the user to use English words instead of numbers.  It was writen for the first commercial business computer system UNIVAC.",
+            "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzx8Aarf1C_4terOKZqxTi52fdyqdpV_J8A&s",
+            "type": "software"        
+        },
+        {
+            "id": 13,
+            "name": "COBOL",
+            "year": "1960",
+            "description": "Designed for business use, COBOL aimed for easy readability and as much machine independence as possible.  Over 200 billion lines of COBOL code still existed in 1997 accounting for 80% of all business software code.",
+            "picture": "https://miro.medium.com/v2/resize:fit:888/1*HyGwWABsk9likhgSGfn1Sg.jpeg",
+            "type": "software"        
+        },
+        {
+            "id": 14,
+            "name": "ASCII",
+            "year": "1963",
+            "description": "American Standard Code for Imformation Interchange permit machines to transfer data, even if they are from different manufacturers.  ASCII code contained 128 unique strings of binary, relating to a character from the English alphabet, numerals, etc.",
+            "picture": "https://media.geeksforgeeks.org/wp-content/uploads/20240304094301/ASCII-Table.png",
+            "type": "software"        
+        },
+        {
+            "id": 15,
+            "name": "BASIC",
+            "year": "1964",
+            "description": "An easy-to-learn programming language widely used in schools all around the world.  A decade after its creation, most computers were shipped with BASIC embedded in their system.",
+            "picture": "https://upload.wikimedia.org/wikipedia/commons/7/7b/AtariBASIC.png",
+            "type": "software"        
+        },
+        {
+            "id": 16,
+            "name": "Microsoft Word",
+            "year": "1983",
+            "description": "Microsoft's new tool 'Word' allowed the user to edit and detail text files.  When Word for Windows was introduced in 1989 it became a global standard.",
+            "picture": "https://images.computerhistory.org/timeline/timeline_sw.languages_1983.microsoft.word.jpg",
+            "type": "software"
+        },
+        {
+            "id": 17,
+            "name": "Matlab",
+            "year": "1984",
+            "description": "A high-level programming language designed to help users use mathematical software libraries without knowledge of FORTRAN.  It is still widely used today.",
+            "picture": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/250px-Matlab_Logo.png",
+            "type": "software"
+        },
+        {
+            "id": 18,
+            "name": "C++ Published",
+            "year": "1985",
+            "description": "Created by Bjarne Stroustrup, C++ is designed from 'a desire to create a language that allows for complex programs...combining the low-level features of BCPL with the high-level structures of Simula'.",
+            "picture": "https://cdn.mycplus.com/mycplus/wp-content/uploads/2023/12/C-Programming-1280x640.png",
+            "type": "software"
+        },
+        {
+            "id": 19,
+            "name": "Windows 3.0",
+            "year": "1990",
+            "description": "Compatible with DOS programs, Windows 3.0 was able to support large graphical applications, run multiple programs simultaneously and included many useful application; Word, Excel, etc.",
+            "picture": "https://static1.howtogeekimages.com/wordpress/wp-content/uploads/2020/05/program_manager.png",
+            "type": "software"
+        },
+        {
+            "id": 20,
+            "name": "Linux Kernal",
+            "year": "1991",
+            "description": "Designed by Linus Torvalds, the Linux Kernal is an open source OS, used in all corners of the internet.",
+            "picture": "https://miro.medium.com/v2/resize:fit:1400/1*OZEhgP0nZgn5C-Pgd1Fhmg.jpeg",
+            "type": "software"
+        },
+        {
+            "id": 21,
+            "name": "Java",
+            "year": "1995",
+            "description": "Java's 'Write Once, Run Anywhere' functionality, allowed programs to run on any system.",
+            "picture": "https://education.oracle.com/file/general/p-80-java.png",
+            "type": "software"
+        },
+        {
+            "id": 22,
+            "name": "Y2k Bug",
+            "year": "2000",
+            "description": "Due to an issue with software interpreting the year 1900 and 2000 the same, panic insued worldwide as people believed the changing of the year would cripple telecommunications, the financial sector and other vital infrastructure.",
+            "picture": "https://www.axiom.tech/wp-content/uploads/2019/02/imgpsh_mobile_save.jpg",
+            "type": "software"
+        },
+        {
+            "id": 23,
+            "name": "ChatGPT Launched",
+            "year": "2022",
+            "description": "ChatGPT uses artificial intelligence to understand and respond to natural language. It can generate images, create code or come up with a list of ideas.  It also contributed to the popularization of AI chatbots.",
+            "picture": "https://diplo-media.s3.eu-central-1.amazonaws.com/2025/03/openai-chatgpt-surge-deepseek.jpg",
+            "type": "software"
+        }
+    ]
+}

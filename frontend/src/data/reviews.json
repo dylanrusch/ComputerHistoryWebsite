@@ -1,0 +1,76 @@
+{
+    "reviews": [
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        },
+        {
+            "itemId": 4,
+            "name": "Walter White",
+            "description": "This is okay",
+            "stars": 3
+        },
+        {
+            "itemId": 8,
+            "name": "Heather Stacy",
+            "description": "This is not good",
+            "stars": 1
+        },
+        {
+            "itemId": 11,
+            "name": "Jeff Markus",
+            "description": "This is great",
+            "stars": 5
+        },
+        {
+            "itemId": 2,
+            "name": "Macy Johnson",
+            "description": "I've seen better",
+            "stars": 2
+        },
+        {
+            "itemId": 0,
+            "name": "Victoria Jones",
+            "description": "This is awesome",
+            "stars": 5
+        },
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        },
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        },
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        },
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        },
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        },
+        {
+            "itemId": 0,
+            "name": "John doe",
+            "description": "This is good",
+            "stars": 4
+        }
+    ]
+}
